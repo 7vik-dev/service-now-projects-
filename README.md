@@ -665,64 +665,11 @@ Example dashboard:
 
 ---
 
-# 📸 Screenshots
 
-Screenshots will be added as the implementation progresses.
-
-Recommended screenshots:
-
-```text
-screenshots/
-├── application/
-│   └── healthcore-app.png
-│
-├── incidents/
-│   ├── incident-form.png
-│   └── incident-list.png
-│
-├── problems/
-│   └── problem-record.png
-│
-├── changes/
-│   └── change-request.png
-│
-├── service-catalog/
-│   ├── catalog.png
-│   └── ehr-access-request.png
-│
-├── flow-designer/
-│   └── ehr-access-flow.png
-│
-├── sla/
-│   ├── sla-definition.png
-│   └── sla-timer.png
-│
-└── dashboards/
-    └── healthcare-dashboard.png
 ```
 
 ---
 
-# 🎥 Demo
-
-A short demonstration video will show:
-
-```text
-1. HealthCore application
-2. Incident creation
-3. Incident assignment
-4. Problem creation
-5. Change request
-6. Service Catalog request
-7. Flow Designer automation
-8. Approval workflow
-9. SLA tracking
-10. Reports and dashboards
-```
-
-Demo video:
-
-> Coming soon
 
 ---
 
@@ -781,22 +728,6 @@ healthcore-healthcare-itsm/
 
 ---
 
-# 🚀 Future Enhancements
-
-Planned improvements:
-
-* [ ] Healthcare CMDB implementation
-* [ ] REST API integration
-* [ ] Integration Hub
-* [ ] MID Server demonstration
-* [ ] ServiceNow Discovery concepts
-* [ ] CSDM-aligned service modeling
-* [ ] Performance Analytics
-* [ ] Advanced healthcare dashboards
-* [ ] Automated incident creation from monitoring system
-* [ ] Knowledge Management integration
-* [ ] Automated notification framework
-
 ---
 
 # 📚 Skills Demonstrated
@@ -827,25 +758,7 @@ Healthcare IT Operations
 
 ---
 
-# 👨‍💻 Project Status
 
-**Status:** 🚧 In Development
-
-This project is being developed and tested in a **ServiceNow Personal Developer Instance (PDI)**.
-
-Features will be marked as completed as they are implemented and tested.
-
----
-
-# ⚠️ Disclaimer
-
-This is an educational and portfolio project.
-
-It is not affiliated with or endorsed by ServiceNow, CitiusTech, or any healthcare organization.
-
-No real patient information, PHI, PII, credentials, production data, or confidential information is used in this project.
-
----
 
 ## ⭐ Author
 
