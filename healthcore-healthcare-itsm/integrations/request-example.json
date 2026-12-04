@@ -1,0 +1,8 @@
+{
+  "short_description": "[HC-DEMO] EHR outage for a fictional department",
+  "description": "Synthetic test. No patient information.",
+  "healthcare_service_key": "ehr",
+  "clinical_impact": "critical",
+  "impact": 1,
+  "urgency": 1
+}

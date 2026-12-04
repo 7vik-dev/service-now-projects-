@@ -1,0 +1,7 @@
+{
+  "case_reference": "DEMO-001",
+  "priority": 1,
+  "assignment_group": "EHR Support",
+  "resolution_sla_hours": 4,
+  "status": "active"
+}
